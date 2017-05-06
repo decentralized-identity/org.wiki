@@ -1,7 +1,7 @@
 ### Base fee tiers:
 
 - Steering and Associate: $50,000
-- Contributor: $25 – includes invites to meetings and the opportunity to join Working Groups (non-voting member)
+- Contributor: $25 – includes invites to meetings and can join Working Groups (non-voting member)
 
 ### Fee Reductions:
 
