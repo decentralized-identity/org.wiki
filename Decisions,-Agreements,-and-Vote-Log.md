@@ -8,7 +8,7 @@ A running log of all decisions, votes, and agreements that arise to member-level
 
 ## Default Code License, Patent Policy, and Copyright for WGs
 
-- Description: DIF fee structure, mitigation, and hardship allowances
+- Description: The various IP-related choices we have made for the Working Groups
 - Time of Consensus: Thursday, May 11 2017 at 12:09 AM PDT
 - Details:
   - Copyright: Creative Commons 4
