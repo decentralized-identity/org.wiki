@@ -6,10 +6,12 @@
 ### Fee Reductions:
 
 - 1-10 employees: $1,500
-- 11-50 employees: $3,000
-- 51-1000 employees: $10,000
-- 1001-5000 employees: $25,000
-- 5001+ employees: $50,000
+- 11-100 employees: $3,000
+- 101-500 employees: $7,000
+- 501-2,500 employees: $10,000
+- 2,501-10,000 employees: $25,000
+- 10,001+ employees: $50,000
+
 
 ### Financial Hardship Evaluation:
 
