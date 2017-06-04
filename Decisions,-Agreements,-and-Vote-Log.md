@@ -1,9 +1,11 @@
 A running log of all decisions, votes, and agreements that arise to member-level.
 
-## Fee Structure
+## Fee Structure [UPDATED]
 
 - Description: DIF fee structure, mitigation, and hardship allowances
-- Time of Consensus: Tuesday, April 11 2017 at 2:34 PM PDT
+- Time of Consensus: 
+  - First member fee agreement: Tuesday, April 11 2017 at 2:34 PM PDT
+  - Update: Friday, June 2 2017
 - Details: https://github.com/decentralized-identity/org/wiki/Fees
 
 ## Default Code License, Patent Policy, and Copyright for WGs
